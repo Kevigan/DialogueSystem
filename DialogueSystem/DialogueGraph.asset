@@ -1,0 +1,314 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9102569977306740085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 486f13c2e8ec7b14197168b3ae146e96, type: 3}
+  m_Name: Event Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.DialogueEventNodeData
+  _guid: d8f74dc1-4554-432c-a9b5-f84dac9e2077
+  _position: {x: 855.00006, y: 603}
+  _nodeColor: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: 68fa331e-93bc-4a67-8b68-ac98eedd2a54
+  _eventId: DeclineQuest
+--- !u!114 &-7498202490996021915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 972f5a664ade0334dad4137dacfb9173, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.InputNodeData
+  _guid: c9df8608-7014-49d9-95d4-41c8a7ed2c8e
+  _position: {x: 115, y: 611}
+  _nodeColor: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: 810d6458-b444-424c-9a24-6c3d14d5068c
+  _dialogueText: I assume you wont make any troubles?
+  _revealMode: 1
+  _revealSpeed: 30
+  _waitForInput: 1
+--- !u!114 &-6968608437114787209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 972f5a664ade0334dad4137dacfb9173, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.InputNodeData
+  _guid: f7608420-059a-46a1-913a-41f5620c8734
+  _position: {x: 115, y: 385}
+  _nodeColor: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: 72bd7719-e086-4f6a-b539-ebe5744ac87f
+  _dialogueText: What brings you to the glorious city of Big Fart Dale?
+  _revealMode: 1
+  _revealSpeed: 30
+  _waitForInput: 0
+--- !u!114 &-4936275287668938082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 486f13c2e8ec7b14197168b3ae146e96, type: 3}
+  m_Name: Event Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.DialogueEventNodeData
+  _guid: d4dbd53b-bd89-46d6-a5e3-c1db70d6818f
+  _position: {x: 855.0001, y: 427.00006}
+  _nodeColor: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: 68fa331e-93bc-4a67-8b68-ac98eedd2a54
+  _eventId: AskForInfo
+--- !u!114 &-2851902391658300867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b10f1ee702aa854459968196919be5d3, type: 3}
+  m_Name: End Node
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DialogueSystem.Data.Nodes.EndNodeData
+  _guid: 68fa331e-93bc-4a67-8b68-ac98eedd2a54
+  _position: {x: 1226.2098, y: 603}
+  _nodeColor: {r: 0.254717, g: 0.08770915, b: 0.08770915, a: 1}
+  _outputLinks: []
+--- !u!114 &-1408676587165853556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad38db2960481494495276d39d5016c5, type: 3}
+  m_Name: Start Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.StartNodeData
+  _guid: d06248af-bbac-4f5b-add3-d5f2908d9b1f
+  _position: {x: -159.23999, y: 238}
+  _nodeColor: {r: 0.09206133, g: 0, b: 0.7264151, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: 49134dd3-d28d-4f33-a4b6-a2313e87484f
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 014212b958bbe994f9a95be3335f2db9, type: 3}
+  m_Name: DialogueGraph
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DialogueSystem.Data.Graphs.DialogueGraph
+  _nodes:
+  - {fileID: 7168646489438868198}
+  - {fileID: 105254558139744855}
+  - {fileID: -9102569977306740085}
+  - {fileID: 3062992194970461400}
+  - {fileID: 4799901095366998062}
+  - {fileID: 2765348006923326813}
+  - {fileID: -4936275287668938082}
+  - {fileID: 7089747546169705246}
+  - {fileID: -1408676587165853556}
+  - {fileID: -2851902391658300867}
+  - {fileID: -6968608437114787209}
+  - {fileID: 2438890397515941835}
+  - {fileID: -7498202490996021915}
+--- !u!114 &105254558139744855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 486f13c2e8ec7b14197168b3ae146e96, type: 3}
+  m_Name: Event Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.DialogueEventNodeData
+  _guid: 26879ebe-312e-4775-ac3b-006a1a083df5
+  _position: {x: 855.0001, y: 757}
+  _nodeColor: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: 68fa331e-93bc-4a67-8b68-ac98eedd2a54
+  _eventId: AcceptQuest
+--- !u!114 &2438890397515941835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 562e5b65f2d8b1f46934a09181a5ffaf, type: 3}
+  m_Name: Delay Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.DelayNodeData
+  _guid: 72bd7719-e086-4f6a-b539-ebe5744ac87f
+  _position: {x: 115, y: 519}
+  _nodeColor: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: c9df8608-7014-49d9-95d4-41c8a7ed2c8e
+  _delaySeconds: 1
+--- !u!114 &2765348006923326813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 972f5a664ade0334dad4137dacfb9173, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.InputNodeData
+  _guid: d1381828-4cb5-41a5-a0ba-d3df18bee457
+  _position: {x: 678.47815, y: 757}
+  _nodeColor: {r: 0.4716981, g: 0, b: 0, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: 26879ebe-312e-4775-ac3b-006a1a083df5
+  _dialogueText: You cannot die!
+  _revealMode: 1
+  _revealSpeed: 30
+  _waitForInput: 1
+--- !u!114 &3062992194970461400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bde5b2eed4d80f2478b3f46c06fdfa02, type: 3}
+  m_Name: Choice Node
+  m_EditorClassIdentifier: Assembly-CSharp::ChoiceNodeData
+  _guid: 810d6458-b444-424c-9a24-6c3d14d5068c
+  _position: {x: 407, y: 578}
+  _nodeColor: {r: 0.17661981, g: 0.69098777, b: 0.764151, a: 1}
+  _outputLinks:
+  - _portName: Choice 1
+    _targetNodeGuid: f7be9b94-a0a5-4d8a-b4f8-7619a798688d
+  - _portName: Choice 0
+    _targetNodeGuid: e275ade4-b1f0-4906-a98b-8f27e0c2b3d0
+  - _portName: Choice 2
+    _targetNodeGuid: d1381828-4cb5-41a5-a0ba-d3df18bee457
+  _choices:
+  - Text: Go to Mordor!
+  - Text: I am Groot!
+  - Text: Hector Salamancar!
+--- !u!114 &4799901095366998062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 972f5a664ade0334dad4137dacfb9173, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.InputNodeData
+  _guid: f7be9b94-a0a5-4d8a-b4f8-7619a798688d
+  _position: {x: 678, y: 603}
+  _nodeColor: {r: 0.7924528, g: 0.42976528, b: 0, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: d8f74dc1-4554-432c-a9b5-f84dac9e2077
+  _dialogueText: Bad groot!
+  _revealMode: 1
+  _revealSpeed: 30
+  _waitForInput: 1
+--- !u!114 &7089747546169705246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 972f5a664ade0334dad4137dacfb9173, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.Nodes.InputNodeData
+  _guid: e275ade4-b1f0-4906-a98b-8f27e0c2b3d0
+  _position: {x: 678, y: 427}
+  _nodeColor: {r: 0.007876454, g: 0.5566038, b: 0.1204359, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: d4dbd53b-bd89-46d6-a5e3-c1db70d6818f
+  _dialogueText: Wise choice hobbit!
+  _revealMode: 1
+  _revealSpeed: 30
+  _waitForInput: 1
+--- !u!114 &7168646489438868198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 972f5a664ade0334dad4137dacfb9173, type: 3}
+  m_Name: Dialogue Node
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::DialogueSystem.Data.Nodes.InputNodeData
+  _guid: 49134dd3-d28d-4f33-a4b6-a2313e87484f
+  _position: {x: 106, y: 238}
+  _nodeColor: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  _outputLinks:
+  - _portName: Next
+    _targetNodeGuid: f7608420-059a-46a1-913a-41f5620c8734
+  _dialogueText: 'Hello there wanderer....
+
+    Bla bla bla bla bla bla
+
+    Bla
+    bla bla bla bla bla
+
+    Bla bla bla bla bla bla
+
+    Bla bla bla bla bla bla
+
+    Bla
+    bla bla bla bla bla
+
+    Bla bla bla bla bla bla
+
+    Bla bla bla bla bla bla
+
+'
+  _revealMode: 1
+  _revealSpeed: 10
+  _waitForInput: 1
